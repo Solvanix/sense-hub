@@ -14,7 +14,6 @@ jobs:
       - name: Set up the repository-pinned pnpm
         uses: pnpm/action-setup@v4
         with:
-          version: 10.4.1
           run_install: false
 
       - name: Set up Node.js
